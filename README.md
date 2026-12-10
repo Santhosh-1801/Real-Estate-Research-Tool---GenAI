@@ -45,11 +45,3 @@ The web app will open in your browser after the set-up is complete.
 
 - One can now ask a question and get the answer based on those news articles
 
-
-
-</br>
-
----
-Copyright (C) Codebasics Inc. All rights reserved.
-
-Additional Terms: This software is licensed under the MIT License. However, commercial use of this software is strictly prohibited without prior written permission from the author. Attribution must be given in all copies or substantial portions of the software.
